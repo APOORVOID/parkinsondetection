@@ -127,9 +127,6 @@ print("""
 """)
 
 
-
-
-
 print("=" * 65)
 print("  STEP 5 : TRAINING THE SVM")
 print("=" * 65)
